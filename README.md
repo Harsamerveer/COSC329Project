@@ -2,10 +2,11 @@ COSC 329 Final Project - Predicting At-Risk Students at Midterm (OULAD)
 Author: Harsamerveer Singh
 
 1. Project Overview
-This project predicts whether online students are at risk of failing or withdrawing by the 50% midterm point of their course, using the Open University Learning Analytics Dataset (OULAD). 
+This project predicts whether online students are at risk of failing or withdrawing by the 50% midterm point of their course, using the Open University Learning Analytics Dataset (OULAD).
+
 Target variable: 1 = At-Risk (Fail or Withdrawn), 0 = Not At-Risk (Pass or Distinction).
 
-2. Project & Bug Status
+3. Project & Bug Status
 - Status: Complete. All three pipeline scripts run end-to-end and export the summary CSVs and charts.
 - Known issues / notes:
   - The raw studentVle.csv file is very large, so step2_build_features.py reads it in 1,000,000-row chunks to avoid memory issues.
@@ -43,4 +44,5 @@ Run the scripts in order from the project root folder:
 7. Generative AI Disclosure
 In accordance with the course policy on Generative AI, Google Gemini was used to assist in writing and structuring the Python scripts for data preprocessing, feature engineering, and model evaluation.
 
-All methodological decisions—including the 50% midterm cut-off, feature selection, handling of class imbalance via SMOTE inside cross-validation folds, and model selection—were directed, reviewed, and verified by the author. All outputs, metrics, and visualizations were independently run, tested, and interpreted for the final presentation and report.
+All methodological decisions:
+Including the 50% midterm cut-off, feature selection, handling of class imbalance via SMOTE inside cross-validation folds, and model selection were directed, reviewed, and verified by the author. All outputs, metrics, and visualizations were independently run, tested, and interpreted for the final presentation and report.
